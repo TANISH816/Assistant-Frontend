@@ -1,34 +1,3 @@
-body {
-  background-color: white;
-  font-family: Arial, Helvetica, sans-serif;
-  margin: 0;
-}
-
-.send-button {
-  background-color: black;
-  color: white;
-  padding: 12px 20px;
-  margin-left: 10px;
-  border: none;
-  border-radius: 10px;
-  font-size: 15px;
-  cursor: pointer;
-}
-
-.chat-input {
-  padding: 12px 15px;
-  border-color: black;
-  font-size: 15px;
-  border-width: 1px;
-  border-radius: 10px;
-  flex-grow: 1;
-}
-
-.chat-input-container {
-  display: flex;
-  margin: 20px 10px;
-}
-
 .app-container {
   background-color: white;
   max-width: 600px;
@@ -38,40 +7,4 @@ body {
   min-height: 600px;
   display: flex;
   flex-direction: column;
-}
-
-.chat-message-user {
-  display: flex;
-  justify-content: right;
-  align-items: start;
-}
-
-.chat-message-bot {
-  display: flex;
-  justify-content: left;
-  align-items: start;
-}
-
-.chat-message-text {
-  background-color: lightblue;
-  padding: 15px 20px;
-  border-radius: 10px;
-  font-size: 15px;
-  margin-left: 10px;
-  margin-bottom: 20px;
-  margin-right: 10px;
-  max-width: 300px;
-  overflow-wrap: break-word;
-}
-
-.chat-image-profile {
-  width: 45px;
-}
-
-.chat-messages-container {
-  flex-grow: 1;
-  margin-top: 20px;
-  align-content: end;
-  overflow: scroll;
-  scrollbar-width: none;
 }
